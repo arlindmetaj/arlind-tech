@@ -9,8 +9,13 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  title: "arlind.tech",
-  description: "Arlind's personal space",
+  metadataBase: new URL("https://arlind.tech"),
+  title: {
+    default: "Arlind Metaj — Product Engineer",
+    template: "%s · arlind.tech",
+  },
+  description:
+    "Arlind Metaj, product engineer in Tirana working across Flutter, React Native, React/Next.js, SwiftUI and Go. Work, writing and contact.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },

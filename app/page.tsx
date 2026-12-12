@@ -18,9 +18,11 @@ const experience = [
       "Collaborated with designers to review and refine interfaces, ensuring proposed solutions are both technically sound and aligned with user experience goals.",
       "Acted as a bridge between engineering and non-engineering stakeholders, making technical trade-offs visible and helping the team move with clarity and confidence.",
       "Drove feature quality end-to-end — from early scoping and design validation through to implementation, testing, and release.",
+      "Led the frontend team on the PayByPhone back office rewrite, setting technical direction, reviewing code, and coordinating delivery across modules.",
+      "Wrote production code across the stack in React and .NET for the back office platform.",
     ],
     projects: [
-      { name: "PayByPhone — Back Office Rewrite (SouthernCross)", description: "Part of the frontend team responsible for rewriting a legacy back office platform. Owned one of the most complex modules (Rates), working closely with Product, Operations, Commercial, and Engineering teams." },
+      { name: "PayByPhone — Back Office Rewrite (SouthernCross)", description: "Led the frontend team rewriting a legacy back office platform in React and .NET. Owned the Rates and Enforcement modules, two of the most complex in the system, working closely with Product, Operations, Commercial, and Engineering teams." },
       { name: "PayByPhone — NorthStar", description: "Contributed to the migration of a native app to a Flutter module, involved from the early stages through to successful shipment." },
       { name: "CVP", description: "Built a Flutter module integrated into PayByPhone for the UK market, enabling customers to pay for MOT, SMR services, and charge their electric vehicles." },
     ],
@@ -72,9 +74,11 @@ const experience = [
 ];
 
 const stack = {
-  Mobile: ["Flutter", "React Native"],
+  Mobile: ["Flutter", "React Native", "SwiftUI"],
   Frontend: ["React", "Next.js", "TypeScript", "JavaScript"],
+  Backend: ["Go", ".NET", "REST APIs"],
   Architecture: ["Clean Architecture", "BLoC", "Riverpod", "MVVM"],
+  Tooling: ["Playwright", "CI/CD", "Git"],
 };
 
 export default async function HomePage() {
@@ -130,6 +134,33 @@ export default async function HomePage() {
                   >
                     <Download size={15} />
                     Download CV
+                  </a>
+                </div>
+                <div className="hero-reveal hero-d3 flex flex-wrap gap-4 text-sm">
+                  <a
+                    href="https://www.linkedin.com/in/arlind-metaj-7575a7205"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="transition-opacity hover:opacity-70"
+                    style={{ color: "var(--dim)" }}
+                  >
+                    LinkedIn ↗
+                  </a>
+                  <a
+                    href="https://github.com/arlindmetaj"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="transition-opacity hover:opacity-70"
+                    style={{ color: "var(--dim)" }}
+                  >
+                    GitHub ↗
+                  </a>
+                  <a
+                    href="/blog"
+                    className="transition-opacity hover:opacity-70"
+                    style={{ color: "var(--dim)" }}
+                  >
+                    Blog →
                   </a>
                 </div>
               </div>
@@ -399,6 +430,40 @@ export default async function HomePage() {
                   style={{ color: "var(--ink)" }}
                 >
                   +355 69 326 0462
+                </a>
+              </div>
+              <div className="flex items-center gap-3">
+                <span
+                  className="text-xs w-16 shrink-0"
+                  style={{ color: "var(--dim)" }}
+                >
+                  LinkedIn
+                </span>
+                <a
+                  href="https://www.linkedin.com/in/arlind-metaj-7575a7205"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm transition-opacity hover:opacity-70"
+                  style={{ color: "var(--ink)" }}
+                >
+                  linkedin.com/in/arlind-metaj
+                </a>
+              </div>
+              <div className="flex items-center gap-3">
+                <span
+                  className="text-xs w-16 shrink-0"
+                  style={{ color: "var(--dim)" }}
+                >
+                  GitHub
+                </span>
+                <a
+                  href="https://github.com/arlindmetaj"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-sm transition-opacity hover:opacity-70"
+                  style={{ color: "var(--ink)" }}
+                >
+                  github.com/arlindmetaj
                 </a>
               </div>
               <div className="flex items-center gap-3">

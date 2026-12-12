@@ -10,16 +10,17 @@ interface TopNavProps {
 }
 
 const sections = [
-  { href: "#work", label: "Work" },
-  { href: "#contact", label: "Contact" },
-  { href: "#github", label: "GitHub" },
+  { href: "/#work", label: "Work" },
+  { href: "/blog", label: "Blog" },
+  { href: "/#contact", label: "Contact" },
+  { href: "/#github", label: "GitHub" },
 ];
 
 export default function TopNav({ loggedIn }: TopNavProps) {
   const router = useRouter();
   const [dark, setDark] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const visibleSections = loggedIn ? sections : sections.filter((s) => s.href !== "#github");
+  const visibleSections = loggedIn ? sections : sections.filter((s) => s.href !== "/#github");
 
   useEffect(() => {
     const saved = localStorage.getItem("theme");
