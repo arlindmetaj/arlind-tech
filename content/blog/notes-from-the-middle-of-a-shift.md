@@ -25,7 +25,7 @@ What will keep you in the loop isn't typing speed or memorizing syntax. It is un
 
 ## 3. The Shift in Engineering Roles
 
-I came across an interesting post on X by Mihail Eric (who teaches Stanford's AI software engineering course, *The Modern Software Developer*) that captures the exact shift happening in tech right now: how the daily role of a software engineer is evolving as AI becomes part of our routine.
+I came across an interesting [post on X](https://x.com/mihail_eric/status/2130726659657699697) by Mihail Eric (who teaches Stanford's AI software engineering course, *The Modern Software Developer*) that captures the exact shift happening in tech right now: how the daily role of a software engineer is evolving as AI becomes part of our routine.
 
 Notice how quickly new engineering titles are taking over job boards?
 
@@ -38,7 +38,7 @@ Notice how quickly new engineering titles are taking over job boards?
 
 From my perspective, this signals far more than a passing trend on X or a rebranding of job titles—it points directly to where software engineering is headed.
 
-For proof, look at Anthropic: they’ve already rolled out a *Claude Forward Deployed Engineer* curriculum in their learning portal alongside their piece, *"How Anthropic's Engineers Turn Ideas into AI Agents."* Both are insightful and worth a close look.
+For proof, look at Anthropic: they’ve already rolled out a [*Claude Forward Deployed Engineer*](https://anthropic-partners.skilljar.com/path/claude-fde) curriculum in their learning portal alongside their piece, [*"How Anthropic's Engineers Turn Ideas into AI Agents."*](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) Both are insightful and worth a close look.
 
 ---
 
