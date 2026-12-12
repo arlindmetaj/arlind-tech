@@ -138,7 +138,7 @@ export default async function HomePage() {
                 </div>
                 <div className="hero-reveal hero-d3 flex flex-wrap gap-4 text-sm">
                   <a
-                    href="https://www.linkedin.com/in/arlind-metaj-7575a7205"
+                    href="https://www.linkedin.com/in/arlind-metaj"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="transition-opacity hover:opacity-70"
@@ -440,7 +440,7 @@ export default async function HomePage() {
                   LinkedIn
                 </span>
                 <a
-                  href="https://www.linkedin.com/in/arlind-metaj-7575a7205"
+                  href="https://www.linkedin.com/in/arlind-metaj"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm transition-opacity hover:opacity-70"
