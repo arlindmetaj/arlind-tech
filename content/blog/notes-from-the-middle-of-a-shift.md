@@ -15,6 +15,8 @@ Most engineers are asking the same question right now: *Will the skills we spent
 
 To some degree, yes. The real question is **which ones?**
 
+This year has been a proof point for where the industry is heading and how we need to revamp our skills. Most software factories spent months trying to prove that agentic AI is the new way of working, the so-called "dark factory" where agents write and ship the code. Along the way we discovered that implementing code is not the hard part anymore. Understanding the domain and the client's needs, and making the right calls on the product, is what shapes a good engineer in this agentic era.
+
 Agents aren't going to prompt themselves, at least not yet. Last-mile debugging, overall architecture, requirements specification, and working directly with business units or clients are all still human responsibilities. People will also keep building frontends, just much faster. There's a good chance we'll do more or less the same kind of work, only done differently.
 
 ## 2. Writing Code Is Cheap. Judgment Isn't.
