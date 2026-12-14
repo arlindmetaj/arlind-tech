@@ -1,7 +1,7 @@
 ---
 title: Notes From the Middle of a Shift
 date: 2026-12-12
-description: Which engineering skills still matter as AI writes more of the code, and the new roles showing up on job boards.
+description: Which engineering skills still matter as AI writes more of the code, how they connect, and the new roles built around them.
 tags: [ai, engineering, careers]
 ---
 
@@ -11,21 +11,106 @@ tags: [ai, engineering, careers]
 
 ## 1. The Core Question
 
-Most engineers are asking the same question right now: *Will the skills we spent years building still matter in the coming years?* 
+Most engineers are asking the same question right now: *Will the skills we spent years building still matter in the coming years?*
 
-To some degree, yes—the real question is, **which ones?** 
+To some degree, yes. The real question is **which ones?**
 
-Agents aren't going to prompt themselves—at least not yet. Last-mile debugging, overall architecture, requirements specification, and working directly with business units or clients are all still human responsibilities. People will also continue to build frontends—just much faster. There's a good chance we will have more or less the same kind of work, only done differently.
+Agents aren't going to prompt themselves, at least not yet. Last-mile debugging, overall architecture, requirements specification, and working directly with business units or clients are all still human responsibilities. People will also keep building frontends, just much faster. There's a good chance we'll do more or less the same kind of work, only done differently.
 
-## 2. Writing Code Is Cheap—Systems Still Matter
+## 2. Writing Code Is Cheap. Judgment Isn't.
 
-There’s a growing realization across the industry that writing code is cheap, even if some people still refuse to believe it. 
+There's a growing realization across the industry that writing code is cheap, even if some people still refuse to believe it.
 
-What will keep you in the loop isn't typing speed or memorizing syntax. It is understanding the broader system, databases, and architecture—and providing the right technical direction to scale them reliably.
+What keeps you in the loop isn't typing speed or memorizing syntax. It's knowing *what* to build and *how it fits* into everything around it.
 
-## 3. The Shift in Engineering Roles
+## 3. What Keeps You in the Loop
 
-I came across an interesting [post on X](https://x.com/mihail_eric/status/2130726659657699697) by Mihail Eric (who teaches Stanford's AI software engineering course, *The Modern Software Developer*) that captures the exact shift happening in tech right now: how the daily role of a software engineer is evolving as AI becomes part of our routine.
+As touched on above, the two most important skills are **system thinking** and **product thinking**.
+
+### System thinking
+
+> An approach to understanding complex problems by looking at the whole system and how its parts interact, rather than breaking everything down into isolated pieces.
+
+### Product thinking
+
+> A problem-first mindset that connects user needs with business goals to build meaningful products.
+
+### Domain, markets and communication
+
+From another perspective, being able to communicate clearly and understand the domain and market you operate in can make a real difference for you inside a company.
+
+The domain tells you how the business actually works. The market tells you who the users are, what competitors do, and where things are going. Communication is what lets you turn all of that into shared understanding with product, business and other engineers.
+
+### How they connect
+
+None of these work on their own. They feed into each other:
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 500" role="img" aria-labelledby="eitl-title eitl-desc" style="width:100%;height:auto;max-width:910px;display:block;margin:0 auto;font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif">
+  <title id="eitl-title">How domain, markets, product, system and communication connect</title>
+  <desc id="eitl-desc">Domain knowledge and market understanding feed product decisions. Product sets requirements for the system, and the system pushes back with constraints and cost. What ships feeds back into understanding the domain and market. Communication runs underneath every step.</desc>
+  <defs>
+    <marker id="eitl-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" style="fill:var(--accent,#c2410c)"/>
+    </marker>
+    <marker id="eitl-arrow-dim" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" style="fill:var(--dim,#79716b)"/>
+    </marker>
+  </defs>
+  <style>
+    .eitl-node{fill:var(--bg,#fafaf9);stroke:var(--line,#d6d3d1);stroke-width:1.5}
+    .eitl-band{fill:var(--hi,#f5f4f2);stroke:var(--line,#d6d3d1);stroke-width:1.5}
+    .eitl-flow{fill:none;stroke:var(--accent,#c2410c);stroke-width:1.75}
+    .eitl-back{fill:none;stroke:var(--dim,#79716b);stroke-width:1.5;stroke-dasharray:5 5}
+    .eitl-tie{stroke:var(--line,#d6d3d1);stroke-width:1.5;stroke-dasharray:2 5}
+    .eitl-label{fill:var(--ink,#1c1917);font-weight:600;font-size:15px;letter-spacing:.05em}
+    .eitl-sub{fill:var(--dim,#79716b);font-size:12.5px}
+    .eitl-edge{fill:var(--dim,#79716b);font-size:12px;font-style:italic}
+    .eitl-dot{fill:var(--accent,#c2410c)}
+  </style>
+  <path class="eitl-back" d="M790,150 C790,20 130,20 130,58" marker-end="url(#eitl-arrow-dim)"/>
+  <text class="eitl-edge" x="460" y="28" text-anchor="middle">what you ship teaches you more</text>
+  <rect class="eitl-node" x="30" y="62" width="200" height="82" rx="14"/>
+  <circle class="eitl-dot" cx="52" cy="92" r="4"/>
+  <text class="eitl-label" x="64" y="97">DOMAIN</text>
+  <text class="eitl-sub" x="52" y="122">How the business works</text>
+  <rect class="eitl-node" x="30" y="236" width="200" height="82" rx="14"/>
+  <circle class="eitl-dot" cx="52" cy="266" r="4"/>
+  <text class="eitl-label" x="64" y="271">MARKETS</text>
+  <text class="eitl-sub" x="52" y="296">Users, competitors, trends</text>
+  <rect class="eitl-node" x="400" y="150" width="180" height="82" rx="14"/>
+  <circle class="eitl-dot" cx="422" cy="180" r="4"/>
+  <text class="eitl-label" x="434" y="185">PRODUCT</text>
+  <text class="eitl-sub" x="422" y="210">What to build, and why</text>
+  <rect class="eitl-node" x="700" y="150" width="180" height="82" rx="14"/>
+  <circle class="eitl-dot" cx="722" cy="180" r="4"/>
+  <text class="eitl-label" x="734" y="185">SYSTEM</text>
+  <text class="eitl-sub" x="722" y="210">How it gets built</text>
+  <path class="eitl-flow" d="M230,103 C320,103 320,178 396,178" marker-end="url(#eitl-arrow)"/>
+  <text class="eitl-edge" x="318" y="92" text-anchor="middle">which problems are real</text>
+  <path class="eitl-flow" d="M230,277 C320,277 320,204 396,204" marker-end="url(#eitl-arrow)"/>
+  <text class="eitl-edge" x="318" y="304" text-anchor="middle">what's worth building</text>
+  <path class="eitl-flow" d="M580,177 L696,177" marker-end="url(#eitl-arrow)"/>
+  <text class="eitl-edge" x="640" y="166" text-anchor="middle">requirements</text>
+  <path class="eitl-back" d="M700,205 L584,205" marker-end="url(#eitl-arrow-dim)"/>
+  <text class="eitl-edge" x="640" y="226" text-anchor="middle">constraints, cost</text>
+  <line class="eitl-tie" x1="130" y1="318" x2="130" y2="392"/>
+  <line class="eitl-tie" x1="490" y1="232" x2="490" y2="392"/>
+  <line class="eitl-tie" x1="790" y1="232" x2="790" y2="392"/>
+  <rect class="eitl-band" x="30" y="392" width="850" height="78" rx="14"/>
+  <circle class="eitl-dot" cx="52" cy="422" r="4"/>
+  <text class="eitl-label" x="64" y="427">COMMUNICATION</text>
+  <text class="eitl-sub" x="52" y="452">Runs under every step: shared understanding with users, product, business and other engineers</text>
+</svg>
+
+- **Domain and markets feed product.** Knowing the business shows which problems are real; knowing the market shows which ones are worth solving.
+- **Product sets the requirements for the system.** What you decide to build defines what the system has to do.
+- **The system pushes back.** Constraints and cost shape what is actually feasible.
+- **What you ship closes the loop.** Every release teaches you something new about the domain and the market.
+- **Communication runs underneath all of it.** Without it, each step happens in isolation.
+
+## 4. The Shift in Engineering Roles
+
+I came across an interesting [post on X](https://x.com/mihail_eric/status/2130726659657699697) by Mihail Eric (who teaches Stanford's AI software engineering course, *The Modern Software Developer*) that captures the shift happening right now: how the daily role of a software engineer is evolving as AI becomes part of our routine.
 
 Notice how quickly new engineering titles are taking over job boards?
 
@@ -34,11 +119,13 @@ Notice how quickly new engineering titles are taking over job boards?
 3. **Platform engineer**
 4. **Product engineer**
 
-## 4. Early Proof Points
+Look at them through the loop above and a pattern shows up. Agent infrastructure and platform engineering sit on the system side. Product engineering sits on the product side. Forward-deployed engineering covers the whole loop: understanding a customer's domain, communicating with their teams, and designing a system that works inside their reality.
 
-From my perspective, this signals far more than a passing trend on X or a rebranding of job titles—it points directly to where software engineering is headed.
+## 5. Early Proof Points
 
-For proof, look at Anthropic: they’ve already rolled out a [*Claude Forward Deployed Engineer*](https://anthropic-partners.skilljar.com/path/claude-fde) curriculum in their learning portal alongside their piece, [*"How Anthropic's Engineers Turn Ideas into AI Agents."*](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) Both are insightful and worth a close look.
+From my perspective, this is more than a passing trend on X or a rebranding of job titles. It points to where software engineering is headed.
+
+For proof, look at Anthropic: they've already rolled out a [*Claude Forward Deployed Engineer*](https://anthropic-partners.skilljar.com/path/claude-fde) curriculum in their partner learning portal, alongside their piece [*"How Anthropic's Engineers Turn Ideas into AI Agents."*](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) Both are worth a close look.
 
 ---
 
@@ -46,4 +133,5 @@ For proof, look at Anthropic: they’ve already rolled out a [*Claude Forward De
 
 - [ ] Takeaways from Anthropic's *Forward Deployed Engineer* path
 - [ ] Breakdown of what these four emerging roles actually own day-to-day
+- [ ] How to practise system and product thinking day to day
 - [ ] Personal workflow changes & lessons learned in production
