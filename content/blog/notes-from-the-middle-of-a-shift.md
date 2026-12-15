@@ -110,7 +110,35 @@ None of these work on their own. They feed into each other:
 - **What you ship closes the loop.** Every release teaches you something new about the domain and the market.
 - **Communication runs underneath all of it.** Without it, each step happens in isolation.
 
-## 4. The Shift in Engineering Roles
+## 4. Before AI: How These Skills Were Built
+
+Let's dive deeper into how these two skills were applied and shaped before AI.
+
+### System thinking
+
+System thinking isn't a new idea. It has been studied in engineering for about 25 years. One of the most cited studies is Heidi Davidz's MIT PhD research, published in [*Systems Engineering* in 2008](https://doi.org/10.1002/sys.20081). She ran 205 interviews across 10 companies, mostly in US aerospace, and compared two control groups with senior systems engineers and proven strong systems thinkers. Her finding: systems thinking develops mainly through experiential learning, combined with certain individual characteristics: tolerance for ambiguity, curiosity, openness, strong interpersonal and communication skills, the ability to ask the right questions, the ability to navigate complexity, and analytical ability.
+
+### Product thinking
+
+Product thinking is a relatively new term. Before, we used to talk about it more as domain ownership or domain knowledge. As a skill, it has barely been studied under its new name, and most of what's written about the "product-minded engineer" comes from practitioners, not research. The closest evidence is Microsoft's study [*What Makes a Great Software Engineer?*](https://faculty.washington.edu/ajko/papers/Li2015GreatEngineers.pdf) (Li, Ko and Zhu, 2015), based on interviews with 59 experienced Microsoft engineers and a follow-up survey of almost 2,000 more. Several of the traits that set great engineers apart are what we'd now call product thinking:
+
+- **Seeing the forest and the trees:** looking at a problem at every level, from technical details to customer needs, company vision and industry trends.
+- **Knowing the customer and the business:** understanding the role the product plays in people's lives and why the company is building it at all.
+- **Knowing the domain:** being familiar with the product's space and its competitors.
+- **Making informed decisions:** weighing options, likely outcomes and trade-offs such as quality versus time to market, based on real context rather than book knowledge.
+- **Knowing the people:** who owns what, who the stakeholders are, and how to align with them.
+
+Where this skill comes from matters too. A study of seven software companies ([Fuller and Kruchten, 2021](https://arxiv.org/abs/2006.04238)) found that whether a team develops a deep understanding of its domain depends heavily on how the organisation is set up. **Teams split into narrow specialisms, kept away from customers, rarely get there.**
+
+### Can someone have one without the other?
+
+I think you can have one without the other, because they grow from different exposure. System thinking comes from living with technical consequences: building, running and fixing real systems over time. Product thinking comes from being close to users and business decisions. An engineer can spend years on complex systems inside a team that never talks to a customer, or the opposite.
+
+But the best engineers combine the two. Microsoft's "forest and trees" trait covers both at once: the technical details at one end, the customer and the business at the other. Design research has argued the same for years, treating systems thinking and design thinking as complementary rather than separate.
+
+The simplest way I can put it: **product thinking is system thinking where the parts include people.** Users, the business and the market are part of the system too. That's the loop in the diagram above.
+
+## 5. The Shift in Engineering Roles
 
 I came across an interesting [post on X](https://x.com/mihail_eric/status/2130726659657699697) by Mihail Eric (who teaches Stanford's AI software engineering course, *The Modern Software Developer*) that captures the shift happening right now: how the daily role of a software engineer is evolving as AI becomes part of our routine.
 
@@ -123,7 +151,7 @@ Notice how quickly new engineering titles are taking over job boards?
 
 Look at them through the loop above and a pattern shows up. Agent infrastructure and platform engineering sit on the system side. Product engineering sits on the product side. Forward-deployed engineering covers the whole loop: understanding a customer's domain, communicating with their teams, and designing a system that works inside their reality.
 
-## 5. Early Proof Points
+## 6. Early Proof Points
 
 From my perspective, this is more than a passing trend on X or a rebranding of job titles. It points to where software engineering is headed.
 
