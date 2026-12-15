@@ -37,11 +37,11 @@ As touched on above, the two most important skills are **system thinking** and *
 
 > A problem-first mindset that connects user needs with business goals to build meaningful products.
 
-### Domain, markets and communication
+### Markets and communication
 
-From another perspective, being able to communicate clearly and understand the domain and market you operate in can make a real difference for you inside a company.
+From another perspective, being able to communicate clearly and understand the market you operate in can make a real difference for you inside a company.
 
-The domain tells you how the business actually works. The market tells you who the users are, what competitors do, and where things are going. Communication is what lets you turn all of that into shared understanding with product, business and other engineers.
+The market tells you who the users are, what competitors do, and where things are going. Communication is what lets you turn that into shared understanding with product, business and other engineers.
 
 ### How they connect
 
